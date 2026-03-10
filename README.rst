@@ -1,9 +1,19 @@
-Template for the Read the Docs tutorial
-=======================================
+Documentation for CS 370
+========================
 
-This GitHub template includes fictional Python library
-with some basic Sphinx docs.
+Documentation for how to set up LogicWorks for Tao Xie's CS 370 course at San Diego State University. 
 
-Read the tutorial here:
+https://cs370-documentation.readthedocs.io/en/latest/
 
-https://docs.readthedocs.io/en/stable/tutorial/
+
+Contributing
+------------
+
+If you would like to fix existing content or submit new guides, please create a pull request in this repository.
+
+License
+-------
+
+The documentation text in ``README.rst`` and ``docs/**/*.rst``, and assets under ``docs/source/images/photos`` are licensed under CC BY 4.0. See ``LICENSE``.
+
+The assets in ``docs/source/images/screenshots`` belong to the respective copyright holders of the software shown.

@@ -2,9 +2,9 @@
 
 # -- Project information
 
-project = 'Lumache'
-copyright = '2021, Graziella'
-author = 'Graziella'
+project = 'CS 370 Documentation'
+copyright = '2026, ganyuke'
+author = 'ganyuke'
 
 release = '0.1'
 version = '0.1.0'
